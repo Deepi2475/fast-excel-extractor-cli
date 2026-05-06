@@ -1,0 +1,11 @@
+# file = "finance.xlsx"
+# output = "exports"
+# sheets = ["Revenue", "2"]
+format = "csv"
+skip_empty_rows = false
+trim_headers = false
+dry_run = false
+continue_on_error = false
+threads = 1
+verbose = false
+quiet = false

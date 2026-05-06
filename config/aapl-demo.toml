@@ -1,0 +1,10 @@
+file = "aapl_complete_dataset.xlsx"
+output = "exports_aapl_config"
+sheets = ["Historical Prices", "Key Statistics", "Summary Stats"]
+format = "csv"
+skip_empty_rows = true
+trim_headers = true
+continue_on_error = false
+threads = 2
+verbose = false
+quiet = false
