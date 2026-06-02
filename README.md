@@ -1,5 +1,9 @@
 # xl2data
 
+## Project Summary
+
+A Rust-based command-line tool designed to extract, clean, and transform Excel workbook data into CSV or Parquet formats for analytics and data engineering workflows.
+
 `xl2data` is a production-minded Rust CLI for extracting selected Excel sheets from `.xlsx` / `.xlsm` workbooks into CSV or Parquet.
 
 ```powershell
@@ -114,6 +118,22 @@ just release-check
 - `summary`: run metrics and final reporting.
 - `errors`: typed errors and exit code mapping.
 
+## Skills Demonstrated
+
+- Rust
+- Data Engineering
+- CLI Development
+- Data Processing
+- ETL
+- CSV Processing
+- Parquet
+- Software Engineering
+- Configuration Management
+
 ## Trade-Offs
 
-CSV export streams rows directly to disk and is the fastest low-memory path. Parquet is stricter and columnar, so this implementation writes UTF-8 string columns in batches. That preserves messy Excel values reliably and avoids schema failures from mixed cell types, while still producing useful Parquet files for downstream tooling.
+CSV export streams rows directly to disk and is the fastest low-memory path. Parquet is stricter and columnar, so this implementation writes UTF-8 string columns in batches. That preserves messy Excel values reliably and avoids schema failures from mixed cell types, while still producing useful Parquet files for downstream tooling. 
+
+## Business Value
+
+This tool simplifies Excel-to-analytics workflows by automating data extraction and transformation, reducing manual spreadsheet processing and improving data accessibility for downstream analytics systems. 
